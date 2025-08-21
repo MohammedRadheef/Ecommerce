@@ -1,9 +1,8 @@
-import React, { useEffect } from 'react'
+import React, { useEffect, useState} from 'react'
 import "./AuthPage.css"
-import { useState } from 'react'
+
 import { Outlet, useLocation, useNavigate} from 'react-router-dom'
-import Register from './Register'
-import Login from './Login'
+
 
 export default function AuthPage() {
   const [isRegister,setisRegister] = useState(true)
@@ -12,7 +11,7 @@ export default function AuthPage() {
 
     useEffect(()=>{
       if (location.pathname =='/auth'){
-        navigate("/login")
+        navigate("/auth/login")
       }
 
     },[location,navigate])
